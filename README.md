@@ -1,6 +1,6 @@
-# dettato
+# dettato-gui
 
-Convert audio recordings into multi-track MIDI with instrument names and drums.
+A fork of [kobimusic/dettato](https://github.com/kobimusic/dettato) with `uv` project tooling and a simple desktop GUI for converting audio to multi-track MIDI.
 
 ## Desktop app
 
