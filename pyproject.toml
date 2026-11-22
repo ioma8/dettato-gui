@@ -17,8 +17,8 @@ dependencies = [
     "scipy>=1.10",
     "soundfile>=0.12",
     "soxr>=0.3",
-    "pretty_midi>=0.2.10",
-    "huggingface_hub>=0.23",
+    "pretty-midi>=0.2.10",
+    "huggingface-hub>=0.23",
     "safetensors>=0.4",
 ]
 keywords = [
@@ -61,6 +61,7 @@ Benchmark = "https://huggingface.co/datasets/kobimusic/dettato-benchmark"
 
 [project.scripts]
 dettato = "dettato.cli:main"
+dettato-gui = "dettato.gui:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
